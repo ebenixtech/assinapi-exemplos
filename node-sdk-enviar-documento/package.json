@@ -1,0 +1,24 @@
+{
+  "name": "assinapi-exemplo-node-sdk-enviar-documento",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Envia um PDF para assinatura eletrônica com o SDK oficial da AssinAPI e imprime o link",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "tsx src/enviar.ts",
+    "status": "tsx src/status.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@assinapi/sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

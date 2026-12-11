@@ -1,0 +1,27 @@
+{
+  "name": "assinapi-exemplo-express-webhook-sem-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Valida a assinatura HMAC dos webhooks da AssinAPI em Node + Express, sem SDK",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@assinapi/sdk": "^0.4.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
